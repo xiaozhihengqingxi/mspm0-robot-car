@@ -178,10 +178,6 @@
 
 **其他功能**：单点导航、多路径点、手动输入坐标、直线校准（A/Z/C 指令）、四套背景主题、中英文切换、地图缩放、轨迹记录、键盘控制。
 
-**3D 模型**：`upper-computer/3d_model.html` 提供小车 3D 模型与拆解演示（Three.js，离线可用）。
-
-![3D 模型](docs/images/3d-model.png)
-
 ---
 
 ## 通信协议
@@ -319,8 +315,7 @@ mspm0-robot-car/
 │       └── shoushikongzhi.ioc       # CubeMX 配置
 ├── upper-computer/
 │   ├── index.html                   # 上位机主文件（双击即用）
-│   ├── 3d_model.html                # 小车 3D 模型与拆解演示
-│   └── lib/                         # Three.js（3D 模型用）
+│   └── README.md                    # 上位机说明
 ├── hardware/
 │   ├── 天猛星拓展板第二版.epro2      # 嘉立创 EDA 工程
 │   └── gerber/                      # Gerber 生产文件
@@ -353,10 +348,6 @@ mspm0-robot-car/
 1. 用 **Keil MDK** 打开 `firmware/handheld/MDK-ARM/shoushikongzhi.uvprojx`
 2. 编译并烧录到 STM32F103C8T6
 3. 上电后按 KEY2 解锁发送，按 KEY1 校准零位
-
-### 3D 模型
-
-直接用浏览器打开 `upper-computer/3d_model.html`，支持一键拆解、隐藏排线、半透明、线框、自动旋转。
 
 ---
 
