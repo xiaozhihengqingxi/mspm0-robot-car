@@ -1,0 +1,21 @@
+# ===== 编译产物 =====
+firmware/car/Debug/
+firmware/handheld/MDK-ARM/shoushikongzhi/
+firmware/handheld/MDK-ARM/_原始备份/
+firmware/handheld/MDK-ARM/*.uvguix.*
+firmware/handheld/MDK-ARM/*.lst
+
+# ===== IDE / 编辑器 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== 系统文件 =====
+Thumbs.db
+.DS_Store
+
+# ===== 临时文件 =====
+_shot_upper.html
+_edgeprofile*/
+*.tmp
